@@ -1,0 +1,13 @@
+UPDATE TAMPILAN ONIX WORKSHOP
+=============================
+1. Backup folder C:\xampp\htdocs\ahass dan export database ahass_app dari phpMyAdmin.
+2. Jalankan database\migrations\006_tampilan_baru.sql SEKALI di phpMyAdmin (Import).
+   (Harus sudah menjalankan migrasi 001, 003, 004, 005 sebelumnya.)
+3. Ekstrak zip ini ke C:\xampp\htdocs\ahass\ dan pilih "Replace / Timpa semua".
+4. HAPUS file lama yang sudah tidak dipakai:
+   - includes\menu.php
+   - includes\home_partmen.php
+   - register_success.php
+5. Tekan Ctrl+F5 di browser.
+Opsional: letakkan logo Anda di assets\img\logo.svg (atau logo.png) -> otomatis dipakai di header & login.
+Opsional: di config\config.php tambahkan  define('BRAND_NAME', 'Onix Workshop');  dan  define('WORKSHOP_NAME', 'Nama Bengkel Anda');
